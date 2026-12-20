@@ -1,5 +1,7 @@
 # app-console-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alekla0126-app-console-mcp-6c7ae0c4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alekla0126-app-console-mcp-6c7ae0c4)
+
 **Google Play Console, App Store Connect and AdMob from your terminal or from Claude — no browser.**
 
 [Español](README.es.md)
